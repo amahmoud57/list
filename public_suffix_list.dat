@@ -15143,6 +15143,12 @@ servicebus.windows.net
 azure-api.us
 azurewebsites.us
 
+// Microsoft Azure App Service Builder
+app.eastasia.builderapps.dev
+app.eastus2.builderapps.dev
+app.eastus2euap.builderapps.dev
+app.westus2.builderapps.dev
+
 // MikroTik : https://mikrotik.com
 // Submitted by MikroTik SysAdmin Team <support@mikrotik.com>
 routingthecloud.com
